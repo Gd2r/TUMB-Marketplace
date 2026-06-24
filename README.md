@@ -2,88 +2,115 @@
 
 ![TUMB Project Banner](assets/tumb-project-banner.jpeg)
 
-TUMB is an AI-powered conversational marketplace built for the Taibah University community. It helps students and staff buy, sell, search, compare, and manage academic-related items through a chatbot-driven mobile experience.
+**TUMB** is an AI-powered conversational marketplace built for the Taibah University community. It helps students and staff post, search, compare, and manage academic-related items through a mobile chatbot experience.
 
-This project was developed as a graduation project for the 2025-2026 academic year. I worked on it over a 4-month development period, with a primary focus on the frontend mobile application, user experience, and marketplace interaction flow.
+This was my graduation project for the 2025-2026 academic year. I worked on it across a 4-month development period, focusing on the frontend mobile application, user experience, marketplace flows, and the screens that users interact with every day.
+
+## Highlights
+
+- Built with **React Native**, **Expo**, and **Expo Router**
+- Includes a **FastAPI** backend with authentication, admin, chat, database, Redis, and AI-agent modules
+- Supports both **rule-based conversation flows** and **AI-assisted marketplace actions**
+- Designed around real student use cases: selling, buying, searching, comparing, recommendations, reporting, and profile management
+- Includes admin moderation screens for managing users and posts
 
 ## My Role
 
 **Frontend Developer / Mobile App Developer**
 
-My work focused on building the user-facing side of the system and shaping the mobile experience around marketplace tasks and conversational interactions.
+My main responsibility was building the user-facing mobile experience and turning the project idea into a working app flow. I worked on the app interface, navigation, marketplace screens, chat interactions, profile flows, and admin-facing frontend views.
 
-### Main Contributions
+### What I Worked On
 
-- Built the React Native / Expo mobile application interface
-- Developed marketplace screens, navigation flows, profile flows, and admin-facing screens
-- Implemented user-facing features for item posting, search, comparison, recommendations, purchase assistance, and reporting
-- Worked on authentication screens and account setup flows
-- Integrated frontend screens with API service layers
-- Iterated on the mobile app over 4 months of graduation project development
+- Developed the React Native / Expo mobile application structure
+- Built tab navigation, authentication screens, chat screens, listing screens, profile screens, and admin screens
+- Implemented marketplace flows for selling, buying, searching, comparing, recommendations, and reporting
+- Designed reusable UI components for cards, inputs, buttons, chat bubbles, bottom sheets, tags, and screen layouts
+- Managed frontend app state with Zustand
+- Structured mock data and chat flow logic for realistic marketplace interactions
+- Helped connect the product vision, UI flow, and technical implementation during the 4-month project period
 
-## Problem
+## Product Overview
 
-Students often lack a safe, simple, and efficient way to buy, sell, and compare academic-related items inside the university community.
+TUMB solves a common student problem: there is no simple, safe, university-focused place to buy, sell, and compare academic-related items such as books, supplies, and student materials.
 
-## Solution
+The app uses a conversational interface to make marketplace actions easier. Instead of forcing users through only traditional menus, TUMB allows them to interact through guided chat flows and AI-assisted actions.
 
-TUMB provides a university-focused marketplace with a conversational interface. Users can interact with the system through structured rule-based flows or AI-assisted conversations to complete marketplace tasks more naturally.
+## Core Features
 
-## Key Features
+- Student and staff login/register flows
+- Marketplace home and featured item experience
+- Create and manage item listings
+- Search items by category or keyword
+- Compare items before buying
+- Recommendation flow for suggested items
+- Purchase assistance flow
+- Report unsafe or misleading listings
+- Profile, account details, notifications, security, order history, and help center screens
+- Admin dashboard, user management, and post moderation screens
+- Backend modules for authentication, chat, admin operations, persistence, Redis, email, rule engine, and AI-agent behavior
 
-- Student and staff authentication
-- Create and manage marketplace listings
-- Search items by category, keyword, or name
-- Compare multiple items
-- Personalized recommendations
-- Purchase assistance and seller connection flow
-- Report inappropriate or misleading posts
-- Profile, account, notification, and security screens
-- Admin moderation tools
-- Rule-based chatbot mode
-- AI-powered conversational mode
+## Architecture
+
+```text
+Mobile App (React Native / Expo)
+        |
+        | User flows, chat UI, listings, profile, admin screens
+        v
+Backend API (FastAPI)
+        |
+        | Auth, admin, chat, marketplace operations
+        v
+Persistence Layer
+        |
+        | PostgreSQL models, repository layer, Redis cache/session support
+        v
+AI + Rule Engine
+        |
+        | Rule-based flows, Claude-powered agent, MCP server tools
+```
 
 ## Tech Stack
 
-### Frontend
+| Area | Technologies |
+| --- | --- |
+| Mobile frontend | React Native, Expo, Expo Router |
+| State and UI | Zustand, reusable custom components |
+| Backend | FastAPI, Python |
+| Data layer | PostgreSQL, Redis |
+| AI layer | Claude, LLM agent workflow, MCP server, rule engine |
+| Project assets | Documentation PDF, demo videos, presentation banner |
 
-- React Native
-- Expo
-- Expo Router
-- JavaScript / TypeScript
-- Zustand
-- Axios
+## Code Walkthrough
 
-### Backend
+Useful places to review:
 
-- FastAPI
-- Python
-- PostgreSQL
-- Redis
-- REST APIs
-
-### AI / Agent Layer
-
-- Large Language Models
-- Claude
-- MCP server integration
-- Rule-based conversation engine
+- `app/(tabs)/` - Main mobile tab screens
+- `app/chat/` - Marketplace action flows such as search, sell, buy, compare, report, and recommendations
+- `app/profile/` - Account, security, notification, help, and history screens
+- `app/admin/` - Admin dashboard and moderation views
+- `src/components/` - Reusable mobile UI components
+- `src/chat/useChatFlow.ts` - Chat flow behavior
+- `src/store/useAppStore.ts` - Frontend app state
+- `backend/api/` - FastAPI route modules
+- `backend/application/` - Backend business logic, AI agent, rule engine, email, auth, and admin services
+- `backend/persistence/` - Database and repository layer
 
 ## Repository Structure
 
 ```text
 .
-├── app/                  # Expo Router screens
+├── app/                  # Expo Router screens and routes
 ├── assets/               # App assets and project banner
 ├── backend/              # FastAPI backend and AI-agent services
-├── components/           # Shared frontend components
+├── components/           # Expo starter/shared components
 ├── constants/            # App constants
-├── src/                  # Frontend API, chat, state, and theme modules
-├── Documentation.pdf
-└── Demo Videos.zip
+├── src/                  # Frontend components, state, chat logic, data, and theme
+├── Documentation.pdf     # Graduation project documentation
+└── Demo Videos.zip       # Project demo videos
 ```
 
-## Frontend Setup
+## Run the Frontend
 
 ```bash
 npm install
@@ -98,25 +125,9 @@ npm run ios
 npm run web
 ```
 
-## Backend Setup
+## Run the Backend
 
-Create a `.env` file inside `backend/` using `backend/.env.example` as a template:
-
-```env
-SECRET_KEY=
-ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=30
-DATABASE_URL=
-ANTHROPIC_API_KEY=
-GMAIL_ADDRESS=
-GMAIL_APP_PASSWORD=
-REDIS_HOST=localhost
-REDIS_PORT=6379
-REDIS_DB=0
-REDIS_PASSWORD=
-```
-
-Then run the FastAPI app:
+Create a `.env` file inside `backend/` using `backend/.env.example` as a template.
 
 ```bash
 cd backend
@@ -130,11 +141,11 @@ Additional Python packages may be required depending on the enabled database, em
 
 ## Project Impact
 
-- Provides a safer student-focused marketplace
-- Simplifies campus trading through a conversational interface
-- Helps students find and compare items faster
-- Supports reuse of academic materials
-- Adds AI-assisted interactions for a smarter user experience
+- Makes campus trading safer and easier for students
+- Reduces friction around finding and comparing academic items
+- Supports reuse of student materials inside the university community
+- Combines traditional marketplace flows with conversational AI assistance
+- Demonstrates full-stack product thinking across mobile UI, backend services, data persistence, and AI-agent behavior
 
 ## Status
 
