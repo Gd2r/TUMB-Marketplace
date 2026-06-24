@@ -4,7 +4,7 @@
 
 **TUMB** is an AI-powered conversational marketplace built for the Taibah University community. It helps students and staff post, search, compare, and manage academic-related items through a mobile chatbot experience.
 
-This was my graduation project for the 2025-2026 academic year. I worked on it across a 4-month development period, focusing on the frontend mobile application, user experience, marketplace flows, and the screens that users interact with every day.
+This was my graduation project for the 2025-2026 academic year. I worked on it across two full semesters, contributing to the full-stack development of the project — from system architecture and backend services in the first semester, to frontend implementation, AI integration, and final delivery in the second.
 
 ## Highlights
 
@@ -16,19 +16,25 @@ This was my graduation project for the 2025-2026 academic year. I worked on it a
 
 ## My Role
 
-**Frontend Developer / Mobile App Developer**
+**Full-Stack Developer — Mobile, Backend & AI Integration**
 
-My main responsibility was building the user-facing mobile experience and turning the project idea into a working app flow. I worked on the app interface, navigation, marketplace screens, chat interactions, profile flows, and admin-facing frontend views.
+My responsibility spanned the entire project lifecycle across both semesters. I contributed to system design, backend development, AI-agent integration, and the full mobile frontend — working across every layer of the stack from database to user interface.
 
 ### What I Worked On
 
+- Designed the system architecture and defined data flow across the mobile app, API, and persistence layers
+- Built and structured FastAPI backend modules: authentication, admin, chat, marketplace operations, and email
+- Designed the database schema and repository layer using PostgreSQL
+- Set up and integrated Redis for session management and caching
+- Researched and implemented the AI-agent behavior, rule engine logic, and MCP server tooling
 - Developed the React Native / Expo mobile application structure
 - Built tab navigation, authentication screens, chat screens, listing screens, profile screens, and admin screens
 - Implemented marketplace flows for selling, buying, searching, comparing, recommendations, and reporting
 - Designed reusable UI components for cards, inputs, buttons, chat bubbles, bottom sheets, tags, and screen layouts
 - Managed frontend app state with Zustand
+- Integrated the mobile app with the FastAPI backend across all major flows
 - Structured mock data and chat flow logic for realistic marketplace interactions
-- Helped connect the product vision, UI flow, and technical implementation during the 4-month project period
+- Led testing, debugging, and final polish ahead of the graduation presentation
 
 ## Product Overview
 
