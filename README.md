@@ -4,7 +4,7 @@
 
 **TUMB** is an AI-powered conversational marketplace built for the Taibah University community. It helps students and staff post, search, compare, and manage academic-related items through a mobile chatbot experience.
 
-This was my graduation project for the 2025-2026 academic year. I worked on it across a 4-month development period, focusing on the frontend mobile application, user experience, marketplace flows, and the screens that users interact with every day.
+This was my graduation project for the 2025-2026 academic year. I worked on it across two full semesters as part of a three-person development team, contributing primarily to the frontend mobile application while also supporting backend integration and AI-agent development throughout the project.
 
 ## Highlights
 
@@ -16,9 +16,9 @@ This was my graduation project for the 2025-2026 academic year. I worked on it a
 
 ## My Role
 
-**Frontend Developer / Mobile App Developer**
+**Frontend Developer — Mobile App, Backend Support & AI Integration**
 
-My main responsibility was building the user-facing mobile experience and turning the project idea into a working app flow. I worked on the app interface, navigation, marketplace screens, chat interactions, profile flows, and admin-facing frontend views.
+My primary responsibility was building the user-facing mobile experience. Alongside the frontend, I contributed to backend API integration and supported the AI-agent development during both semesters of the project.
 
 ### What I Worked On
 
@@ -28,7 +28,9 @@ My main responsibility was building the user-facing mobile experience and turnin
 - Designed reusable UI components for cards, inputs, buttons, chat bubbles, bottom sheets, tags, and screen layouts
 - Managed frontend app state with Zustand
 - Structured mock data and chat flow logic for realistic marketplace interactions
-- Helped connect the product vision, UI flow, and technical implementation during the 4-month project period
+- Assisted with backend API integration between the mobile app and FastAPI services
+- Contributed to testing and refinement of the AI-agent conversational flows
+- Participated in system architecture planning and documentation across both semesters
 
 ## Product Overview
 
@@ -139,6 +141,25 @@ uvicorn main:app --reload
 
 Additional Python packages may be required depending on the enabled database, email, Redis, and AI-agent features.
 
+## Contributors
+
+**Code Development Team**
+
+- **Hisham Alahmdi** — Frontend Development, Backend Integration Support & AI Agent Contribution
+- **Yousef Alqrafi** — Backend Development
+- **Ammar Almughamisi** — AI Integration & Conversational Agent Development
+
+**Acknowledgments**
+
+Special thanks to the other project team members who contributed to:
+
+- Documentation
+- Research and analysis
+- System testing
+- UML modeling
+- Report preparation
+- Project support throughout the development process
+
 ## Project Impact
 
 - Makes campus trading safer and easier for students
@@ -146,6 +167,10 @@ Additional Python packages may be required depending on the enabled database, em
 - Supports reuse of student materials inside the university community
 - Combines traditional marketplace flows with conversational AI assistance
 - Demonstrates full-stack product thinking across mobile UI, backend services, data persistence, and AI-agent behavior
+
+## Academic Information
+
+This project was developed as a graduation project for the Bachelor of Science in Computer Science at Taibah University, completed across two semesters for the 2025-2026 academic year.
 
 ## Status
 
