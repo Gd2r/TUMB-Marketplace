@@ -2,9 +2,25 @@
 
 ![TUMB Project Banner](assets/tumb-project-banner.jpeg)
 
+<p align="center">
+  <img src="docs/media/tumb-ai-agent-demo.gif" alt="TUMB AI agent demo: searching for jeans, comparing two listings and sending a purchase request through chat" width="320">
+  <br>
+  <em>AI agent demo (2× speed): search → compare → purchase request, all through chat.</em>
+</p>
+
 **TUMB** is an AI-powered conversational marketplace built for the Taibah University community. It helps students and staff post, search, compare, and manage academic-related items through a mobile chatbot experience.
 
-This was my graduation project for the 2025-2026 academic year. I worked on it across two full semesters as part of a three-person development team, contributing primarily to the frontend mobile application while also supporting backend integration and AI-agent development throughout the project.
+This was my graduation project for the 2025-2026 academic year, built over two semesters by a **team of three developers**. **I led the frontend** (the React Native / Expo mobile app) and also supported backend integration and AI-agent development.
+
+## At a Glance
+
+| | |
+| --- | --- |
+| Team | 3 developers |
+| My role | Frontend lead: React Native / Expo mobile app |
+| Frontend status | The mobile app in this repository runs on **mock data** (`src/data/mock.ts`); its screens do not call the FastAPI backend yet |
+| Backend | FastAPI, PostgreSQL, Redis, Claude-powered LangGraph agent, rule engine, MCP server |
+| Demo videos | Full-length demos are attached to the [GitHub Releases](https://github.com/Gd2r/TUMB-Marketplace/releases) page |
 
 ## Highlights
 
@@ -16,7 +32,7 @@ This was my graduation project for the 2025-2026 academic year. I worked on it a
 
 ## My Role
 
-**Frontend Developer — Mobile App, Backend Support & AI Integration**
+**Frontend Lead — Mobile App, Backend Support & AI Integration**
 
 My primary responsibility was building the user-facing mobile experience. Alongside the frontend, I contributed to backend API integration and supported the AI-agent development during both semesters of the project.
 
@@ -81,7 +97,7 @@ AI + Rule Engine
 | Backend | FastAPI, Python |
 | Data layer | PostgreSQL, Redis |
 | AI layer | Claude, LLM agent workflow, MCP server, rule engine |
-| Project assets | Documentation PDF, demo videos, presentation banner |
+| Project assets | Documentation PDF, presentation banner, demo videos (GitHub Releases) |
 
 ## Code Walkthrough
 
@@ -108,8 +124,8 @@ Useful places to review:
 ├── components/           # Expo starter/shared components
 ├── constants/            # App constants
 ├── src/                  # Frontend components, state, chat logic, data, and theme
-├── Documentation.pdf     # Graduation project documentation
-└── Demo Videos.zip       # Project demo videos
+├── docs/                 # Portfolio summary and README media (demo GIF)
+└── Documentation.pdf     # Graduation project documentation
 ```
 
 ## Run the Frontend
@@ -145,7 +161,7 @@ Additional Python packages may be required depending on the enabled database, em
 
 **Code Development Team**
 
-- **Hisham Alahmdi** — Frontend Development, Backend Integration Support & AI Agent Contribution
+- **Hisham Alahmadi** — Frontend Development, Backend Integration Support & AI Agent Contribution
 - **Yousef Alqrafi** — Backend Development
 - **Ammar Almughamisi** — AI Integration & Conversational Agent Development
 
